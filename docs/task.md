@@ -1,0 +1,45 @@
+# Tarefas: Expansão do Template Base-v2-Static
+
+- [x] Identificar componentes e configurações essenciais
+- [x] Criar estrutura base do template (Vite + Configurações)
+- [x] Implementar padrões de design system genéricos
+- [x] Documentar o funcionamento e customização do template
+- [x] Implementar seção de Depoimentos (Testimonials)
+- [x] Implementar seção de FAQ (Acordeão)
+- [x] Implementar seção de Contato
+- [x] Ajustar navegação do Header (Adicionar FAQ)
+- [x] Padronizar títulos em todas as seções (Ex: Serviços)
+- [x] Refinar seção de Contato (Inverter colunas + Google Maps Mock)
+- [x] Integrar ícones de contato e redes sociais (Header/Footer)
+- [x] Centralizar menu de navegação no Header
+- [x] Adicionar horário de atendimento na seção de Contato
+- [x] Implementar widget flutuante do WhatsApp
+- [x] Aplicar melhorias da revisão de código
+- [x] Validar build final pós-melhorias
+
+## Fase 2: Construtor (Automação)
+- [x] **Phase 1: Research & PRD Inspection**
+    - [x] Read `PRD_Construtor.md`
+    - [x] Check existing scaffolding in `template/.tool/`
+    - [x] Analyze `manifest.json` structure
+- [x] **Phase 2: Core Logic Implementation**
+    - [x] CLI Argument Parsing (`--url`, `--name`, etc.)
+    - [x] API Integration with `SiteExtractor`
+    - [x] Diagnostic Engine (JSON vs Manifest)
+- [x] **Phase 3: Wizard & UI**
+    - [x] Implementation of the dynamic Wizard (Node.js Native)
+    - [x] Session Draft persistence (`_drafts/`)
+- [x] **Phase 4: Populate Engine**
+    - [x] Directory Cloning (`template/` -> `clientes/`)
+    - [x] Image Downloader & Optimizer
+    - [x] Color Conversion (HEX -> HSL)
+    - [x] Content Injection (Index.tsx population)
+- [/] **Phase 5: Final Touches**
+    - [x] Client Registry (`_registro.json`)
+    - [x] Template CSS Fix (PostCSS/Tailwind configuration)
+    - [ ] VS Code "Open Folder" automation
+    - [ ] Floating Dev Tool in Template
+- [ ] Testes e Validação
+    - [ ] Testar fluxo automático (Score > 70)
+    - [ ] Testar fluxo Wizard (Score < 70)
+    - [ ] Validar persistência de drafts
