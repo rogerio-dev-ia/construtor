@@ -1,0 +1,141 @@
+{
+  "version": "1.0.0",
+  "template_name": "Base-v2-Static",
+  "fields": [
+    {
+      "key": "COMPANY_NAME",
+      "criticality": "required",
+      "json_path": "metadata.title",
+      "group": "Identidade",
+      "label": "Nome da Empresa"
+    },
+    {
+      "key": "LOGO_IMAGE",
+      "criticality": "optional",
+      "json_path": "branding.logo",
+      "group": "Identidade",
+      "label": "Logomarca URL"
+    },
+    {
+      "key": "TAGLINE",
+      "criticality": "recommended",
+      "json_path": "metadata.description",
+      "group": "Identidade",
+      "label": "Tagline"
+    },
+    {
+      "key": "COLOR_PRIMARY",
+      "criticality": "required",
+      "json_path": "metadata.brand_colors.primary",
+      "group": "Identidade",
+      "label": "Cor Primária (HEX)"
+    },
+    {
+      "key": "COLOR_SECONDARY",
+      "criticality": "recommended",
+      "json_path": "metadata.brand_colors.secondary",
+      "group": "Identidade",
+      "label": "Cor Secundária (HEX)"
+    },
+    {
+      "key": "COLOR_ACCENT",
+      "criticality": "optional",
+      "json_path": "metadata.brand_colors.accent",
+      "group": "Identidade",
+      "label": "Cor de Destaque (HEX)"
+    },
+    {
+      "key": "COLOR_BACKGROUND",
+      "criticality": "optional",
+      "json_path": "metadata.brand_colors.background",
+      "group": "Identidade",
+      "label": "Cor de Fundo (HEX)"
+    },
+    {
+      "key": "COLOR_TEXT",
+      "criticality": "optional",
+      "json_path": "metadata.brand_colors.text",
+      "group": "Identidade",
+      "label": "Cor do Texto (HEX)"
+    },
+    {
+      "key": "PHONE_NUMBER",
+      "criticality": "required",
+      "json_path": "metadata.contacts.phones[0]",
+      "group": "Contato",
+      "label": "Telefone"
+    },
+    {
+      "key": "EMAIL",
+      "criticality": "recommended",
+      "json_path": "metadata.contacts.emails[0]",
+      "group": "Contato",
+      "label": "E-mail"
+    },
+    {
+      "key": "WHATSAPP_URL",
+      "criticality": "required",
+      "json_path": "metadata.contacts.whatsapp",
+      "group": "Contato",
+      "label": "WhatsApp (número com DDI)"
+    },
+    {
+      "key": "ADDRESS",
+      "criticality": "recommended",
+      "json_path": "metadata.structured_data.address.streetAddress",
+      "group": "Contato",
+      "label": "Endereço"
+    },
+    {
+      "key": "INSTAGRAM_URL",
+      "criticality": "optional",
+      "json_path": "metadata.contacts.social[?platform==instagram].url",
+      "group": "Contato",
+      "label": "Instagram URL"
+    },
+    {
+      "key": "BUSINESS_HOURS",
+      "criticality": "recommended",
+      "json_path": "metadata.structured_data.openingHoursSpecification",
+      "group": "Horários",
+      "label": "Horário de Atendimento"
+    },
+    {
+      "key": "HERO_TEXT",
+      "criticality": "recommended",
+      "json_path": "markdown:h1",
+      "group": "Conteúdo",
+      "label": "Texto Principal (Hero)"
+    },
+    {
+      "key": "ABOUT_TEXT",
+      "criticality": "recommended",
+      "json_path": "markdown:h2_about",
+      "group": "Conteúdo",
+      "label": "Texto Sobre"
+    },
+    {
+      "key": "SERVICES",
+      "criticality": "required",
+      "json_path": "metadata.headings.h3",
+      "group": "Conteúdo",
+      "label": "Serviços (lista)"
+    },
+    {
+      "key": "HERO_IMAGE",
+      "criticality": "recommended",
+      "json_path": "metadata.images[0]",
+      "group": "Imagens",
+      "label": "Imagem Hero URL"
+    },
+    {
+      "key": "ABOUT_IMAGE",
+      "criticality": "optional",
+      "json_path": "metadata.images[1]",
+      "group": "Imagens",
+      "label": "Imagem Sobre URL"
+    }
+  ],
+  "score_threshold": 70,
+  "draft_expiry_days": 7
+}
